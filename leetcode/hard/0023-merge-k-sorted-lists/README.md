@@ -56,21 +56,11 @@ Output: []
 ## Solution
 
 **Language:** C++  
-**Runtime:** 110 ms (beats 8.07%)  
-**Memory:** 18.4 MB (beats 69.49%)  
-**Submitted:** 2026-11-25T15:19:43.109Z  
+**Runtime:** 99 ms (beats 13.56%)  
+**Memory:** 18.4 MB (beats 51.58%)  
+**Submitted:** 2026-12-04T15:13:21.226Z  
 
 ```cpp
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     ListNode *next;
- *     ListNode() : val(0), next(nullptr) {}
- *     ListNode(int x) : val(x), next(nullptr) {}
- *     ListNode(int x, ListNode *next) : val(x), next(next) {}
- * };
- */
 class Solution {
 public:
     ListNode * mergetwo(ListNode* l1 , ListNode* l2){
