@@ -2,9 +2,9 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-468-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-67_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-03--12--2026-green?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-469-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-68_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-04--12--2026-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
@@ -18,14 +18,14 @@
 |:---:|:---:|
 | 🟢 Easy | **127** |
 | 🟡 Medium | **313** |
-| 🔴 Hard | **10** |
-| **Total** | **468** |
+| 🔴 Hard | **11** |
+| **Total** | **469** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| C++ | **317** |
+| C++ | **318** |
 | c_cpp | **151** |
 
 ## 📂 Repository Structure
@@ -45,6 +45,6 @@
 
 <div align="center">
 
-*Last updated: 2026-12-03* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2026-12-04* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
