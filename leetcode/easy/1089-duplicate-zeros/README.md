@@ -40,9 +40,9 @@ Explanation: After calling your function, the input array is modified to: [1,2,3
 ## Solution
 
 **Language:** C++  
-**Runtime:** 2 ms (beats 28.03%)  
-**Memory:** 13.9 MB (beats 87.24%)  
-**Submitted:** 2026-11-24T12:26:59.793Z  
+**Runtime:** 1 ms (beats 35.59%)  
+**Memory:** 13.9 MB (beats 84.30%)  
+**Submitted:** 2026-12-14T04:17:37.332Z  
 
 ```cpp
 class Solution {
