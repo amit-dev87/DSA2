@@ -48,9 +48,9 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 ## Solution
 
 **Language:** C++  
-**Runtime:** 329 ms (beats 27.44%)  
-**Memory:** 81.5 MB (beats 8.64%)  
-**Submitted:** 2026-12-18T01:32:06.466Z  
+**Runtime:** 329 ms (beats 27.57%)  
+**Memory:** 81.3 MB (beats 23.32%)  
+**Submitted:** 2026-12-19T15:34:06.486Z  
 
 ```cpp
 class Solution {
