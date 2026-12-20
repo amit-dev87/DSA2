@@ -8,12 +8,14 @@ You are given an integer array `height` of length `n`. There are `n` vertical li
 
 Find two lines that together with the x-axis form a container, such that the container contains the most water.
 
-Return  *the maximum amount of water a container can store*.
+Return *the maximum amount of water a container can store*.
 
- **Notice**  that you may not slant the container.
+ **Notice** that you may not slant the container.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -35,16 +37,16 @@ Output: 1
 
  **Constraints:** 
 
-- n == height.length
-- 2 <= n <= 105
-- 0 <= height[i] <= 104
+- `n == height.length`
+- `2 <= n <= 105`
+- `0 <= height[i] <= 104`
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 2 ms (beats 38.95%)  
-**Memory:** 62.8 MB (beats 73.61%)  
-**Submitted:** 2026-10-27T08:28:41.575Z  
+**Runtime:** 2 ms (beats 40.51%)  
+**Memory:** 62.8 MB (beats 73.14%)  
+**Submitted:** 2026-12-20T13:54:57.226Z  
 
 ```cpp
 class Solution {
