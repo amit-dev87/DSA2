@@ -23,9 +23,9 @@ Output: "a"
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.02 s  
+**Runtime:** 0.03 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T15:32:37.368Z  
+**Submitted:** 2026-12-23T15:35:31.446Z  
 
 ```cpp
 class Solution {
