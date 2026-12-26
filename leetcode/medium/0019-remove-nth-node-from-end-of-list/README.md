@@ -36,21 +36,21 @@ Output: [1]
 
  **Constraints:** 
 
-- The number of nodes in the list is sz.
-- 1 <= sz <= 30
-- 0 <= Node.val <= 100
-- 1 <= n <= sz
+- The number of nodes in the list is `sz`.
+- `1 <= sz <= 30`
+- `0 <= Node.val <= 100`
+- `1 <= n <= sz`
 
  
 
- **Follow up:**  Could you do this in one pass?
+ **Follow up:** Could you do this in one pass?
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 14.9 MB (beats 92.47%)  
-**Submitted:** 2026-10-09T08:37:37.219Z  
+**Memory:** 15 MB (beats 25.91%)  
+**Submitted:** 2026-12-26T03:50:34.343Z  
 
 ```cpp
 /**
